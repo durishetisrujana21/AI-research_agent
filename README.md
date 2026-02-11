@@ -1,5 +1,7 @@
 # AI Research Agent (Groq + Tavily)
 
+The public link:https://ai-research-agent-3h8x.onrender.com/
+
 This project is a simple AI Research Agent built using:
 
 - Groq API (LLM)
