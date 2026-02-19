@@ -2,24 +2,16 @@ import os
 from groq import Groq
 from tavily import TavilyClient
 from dotenv import load_dotenv
+print("GROQ KEY:", os.getenv("GROQ_API_KEY"))
+
 
 # ---------------------------------
 # Load API Keys from .env
 # ---------------------------------
-load_dotenv()  # Works locally
+load_dotenv()
 
-GROQ_API_KEY = os.getenv("GROQ_API_KEY")
-TAVILY_API_KEY = os.getenv("TAVILY_API_KEY")
-
-if not GROQ_API_KEY:
-    raise ValueError("GROQ_API_KEY not found. Set it in environment variables.")
-
-if not TAVILY_API_KEY:
-    raise ValueError("TAVILY_API_KEY not found. Set it in environment variables.")
-
-groq_client = Groq(api_key=GROQ_API_KEY)
-tavily_client = TavilyClient(api_key=TAVILY_API_KEY)
-
+groq_client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+tavily_client = TavilyClient(api_key=os.getenv("TAVILY_API_KEY"))
 
 
 # ---------------------------------
