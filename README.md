@@ -1,6 +1,6 @@
 # AI Research Agent (Groq + Tavily)
 
-The public link:https://ai-research-agent-3h8x.onrender.com/
+The public link:https://ai-research-agent-3-b6av.onrender.com/
 
 This project is a simple AI Research Agent built using:
 
